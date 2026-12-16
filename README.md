@@ -4,6 +4,14 @@
 
 I build tools that check AI-generated claims against source data. My background is in product analytics, experimentation and pricing on two-sided platforms.
 
+## Can you trust the number?
+
+[Try the portfolio](https://davydov.my/engineering/) · [Compare the two calculations](https://davydov.my/engineering/trusted-metrics/#definitions)
+
+Two reports cover the same 3,019 orders. One gives an average order value of 342.28. The other gives 341.78. Both calculations are right. Only one deducts returns.
+
+In this synthetic example, you can inspect the two definitions. In a separate [scripted replay](https://davydov.my/engineering/trusted-metrics/#receipt), change the sales figure and see why a well-formed answer fails verification.
+
 ## Would you ship it?
 
 [AB Factory](https://github.com/yzotop/ab-factory-demo) tests rollout decisions on synthetic A/B experiments. A simple rule matched the reference policy on all 100 training cases. On a larger set, it matched 281 of 660 decisions. I looked more closely at the 361 cases where the rule recommended shipping.
