@@ -6,32 +6,24 @@ I build tools that check AI-generated claims against source data. My background 
 
 [Engineering portfolio](https://davydov.my/engineering/) · [Browser source](https://github.com/yzotop/alexdavydov.github.io/tree/main/engineering) · [LinkedIn](https://www.linkedin.com/in/alexanderdavydow/)
 
-## Can you trust the number?
+## Four interactive projects
 
-[Trusted Metrics Copilot · compare the two calculations](https://davydov.my/engineering/trusted-metrics/#definitions)
-
-Two reports cover the same 3,019 orders. One gives an average order value of 342.28. The other gives 341.78. Both calculations are right. Only one deducts returns.
-
-In this synthetic example, you can inspect the two definitions. In a separate [scripted replay](https://davydov.my/engineering/trusted-metrics/#receipt), change the sales figure and see why a well-formed answer fails verification.
-
-### Two more failure cases
-
-- [Metric Knowledge MCP](https://davydov.my/engineering/metric-knowledge/) — compare four ways to retrieve a definition and see how an exact quote can answer the wrong question.
-- [SourceWatch](https://davydov.my/engineering/sourcewatch/) — reorder two deliveries and find a safe point to restart the pipeline.
+| Project | What you can try |
+| --- | --- |
+| 01 · [Trusted Metrics Copilot](https://davydov.my/engineering/trusted-metrics/#definitions) | Reconcile two average order values for the same 3,019 orders. One calculation deducts returns. [Test a changed figure](https://davydov.my/engineering/trusted-metrics/#receipt). |
+| 02 · [Metric Knowledge MCP](https://davydov.my/engineering/metric-knowledge/) | Compare four search strategies and spot an exact quote that answers the wrong question. |
+| 03 · [SourceWatch](https://davydov.my/engineering/sourcewatch/) | Swap two deliveries and choose where to restart the pipeline without losing history. |
+| 04 · [Experiment Reviewer](https://davydov.my/engineering/experiment-reviewer/) | Check five claims in an A/B test memo. Add a missing metric or reverse the fourth week’s gain. |
 
 ## Would you ship it?
 
-[AB Factory](https://github.com/yzotop/ab-factory-demo) tests rollout decisions on synthetic A/B experiments. A simple rule matched the reference policy on all 100 training cases. On a larger set, it matched 281 of 660 decisions. I looked more closely at the 361 cases where the rule recommended shipping.
+In a synthetic seven-day test, revenue **per user** rose 4.71%. The rollout rule said to ship. The experiment contract required a check on daily active users, but the table contained no DAU measurements for either group.
 
-| Reference decision on the 361 proposed launches | Cases |
-| --- | ---: |
-| Ship | 10 |
-| Investigate | 260 |
-| Do not ship | 91 |
+[Try the five scenarios](https://davydov.my/engineering/experiment-reviewer/) · [Explore the AB Factory repository](https://github.com/yzotop/ab-factory-demo) · [Read the Python code](https://github.com/yzotop/ab-factory-demo/tree/69fd876029b1d142186504224b61c499882efd68/reviewer)
 
-These results describe one deterministic rule on a synthetic dataset. In [one of the 91 rejected launches](https://github.com/yzotop/ab-factory-demo/tree/main/40_ab_factory/vk-style/cases_mvp_v2/case_025), revenue rose 4.71%. Was a seven-day test long enough to rule out a novelty effect?
+The rule-based reviewer checks short Russian memos. On 24 synthetic test memos it correctly identified and assessed **53 of 68 claims**. In one case it endorsed a recommendation the author had asked to delete.
 
-[Inspect the evaluation code](https://github.com/yzotop/ab-factory-demo/blob/c7c88599b37a592a739e3d14236f94daf14b9310/42_workflows/ab_factory/selfcheck.py) · [Try the trainer](https://yzotop.github.io/ab-factory-demo/trainer.html)
+[Inspect the failure and reproduce the benchmark](https://github.com/yzotop/ab-factory-demo/blob/69fd876029b1d142186504224b61c499882efd68/research/memo-benchmark-v1/README.md)
 
 ## When data arrives late
 
