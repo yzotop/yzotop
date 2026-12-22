@@ -2,18 +2,20 @@
 
 **Applied AI Engineer · Analytics Systems**
 
-I build tools that check AI-generated claims against source data. My background is in product analytics, experimentation and pricing on two-sided platforms.
+I lead analytics and build systems that check reports against source data. My background is in product analytics, experimentation and pricing on two-sided platforms.
 
 [Engineering portfolio](https://davydov.my/engineering/) · [Browser source](https://github.com/yzotop/alexdavydov.github.io/tree/main/engineering) · [LinkedIn](https://www.linkedin.com/in/alexanderdavydow/)
 
 ## Four interactive projects
 
+Change a figure, remove a required metric or replay a late delivery. The browser demos use synthetic data and recorded results. You can also run the [Experiment Reviewer in Python](https://github.com/yzotop/ab-factory-demo).
+
 | Project | What you can try |
 | --- | --- |
 | 01 · [Trusted Metrics Copilot](https://davydov.my/engineering/trusted-metrics/#definitions) | Reconcile two average order values for the same 3,019 orders. One calculation deducts returns. [Test a changed figure](https://davydov.my/engineering/trusted-metrics/#receipt). |
-| 02 · [Metric Knowledge MCP](https://davydov.my/engineering/metric-knowledge/) | Compare four search strategies and spot an exact quote that answers the wrong question. |
-| 03 · [SourceWatch](https://davydov.my/engineering/sourcewatch/) | Swap two deliveries and choose where to restart the pipeline without losing history. |
-| 04 · [Experiment Reviewer](https://davydov.my/engineering/experiment-reviewer/) | Check five claims in an A/B test memo. Add a missing metric or reverse the fourth week’s gain. |
+| 02 · [Experiment Reviewer](https://davydov.my/engineering/experiment-reviewer/) | Check five claims in an A/B test memo. Add a missing metric or reverse the fourth week’s gain. |
+| 03 · [Metric Knowledge MCP](https://davydov.my/engineering/metric-knowledge/) | Compare four search strategies and spot an exact quote that answers the wrong question. |
+| 04 · [SourceWatch](https://davydov.my/engineering/sourcewatch/) | Swap two deliveries and choose where to restart the pipeline without losing history. |
 
 ## Would you ship it?
 
@@ -25,7 +27,7 @@ The rule-based reviewer checks short Russian memos. On 24 synthetic test memos i
 
 [Inspect the failure and reproduce the benchmark](https://github.com/yzotop/ab-factory-demo/blob/69fd876029b1d142186504224b61c499882efd68/research/memo-benchmark-v1/README.md)
 
-## When data arrives late
+## Analytics Office · When data arrives late
 
 Store 16 had the largest increase in the value of returns. The team reviewed it. Then 15 late records moved store 17 into first place. Which parts of the original review still hold?
 
