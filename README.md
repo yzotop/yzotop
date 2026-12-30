@@ -2,37 +2,24 @@
 
 **Applied AI Engineer · Analytics Systems**
 
-I lead analytics and build systems that check reports against source data. My background is in product analytics, experimentation and pricing on two-sided platforms.
+I lead analytics and build tools that check AI-generated reports against source data. I work on experiments, pricing and monetization.
 
-[Engineering portfolio](https://davydov.my/engineering/) · [Browser source](https://github.com/yzotop/alexdavydov.github.io/tree/main/engineering) · [LinkedIn](https://www.linkedin.com/in/alexanderdavydow/)
+[Try a report check](https://davydov.my/engineering/trusted-metrics/#receipt) · [Run a review in Python](https://github.com/yzotop/ab-factory-demo) · [LinkedIn](https://www.linkedin.com/in/alexanderdavydow/)
 
-## Four interactive projects
+![Build · Evaluate · Operate](github-readme.png)
 
-Change a figure, remove a required metric or replay a late delivery. The browser demos use synthetic data and recorded results. You can also run the [Experiment Reviewer in Python](https://github.com/yzotop/ab-factory-demo).
+## When should a report go back to an analyst?
 
-| Project | What you can try |
-| --- | --- |
-| 01 · [Trusted Metrics Copilot](https://davydov.my/engineering/trusted-metrics/#definitions) | Reconcile two average order values for the same 3,019 orders. One calculation deducts returns. [Test a changed figure](https://davydov.my/engineering/trusted-metrics/#receipt). |
-| 02 · [Experiment Reviewer](https://davydov.my/engineering/experiment-reviewer/) | Check five claims in an A/B test memo. Add a missing metric or reverse the fourth week’s gain. |
-| 03 · [Metric Knowledge MCP](https://davydov.my/engineering/metric-knowledge/) | Compare four search strategies and spot an exact quote that answers the wrong question. |
-| 04 · [SourceWatch](https://davydov.my/engineering/sourcewatch/) | Swap two deliveries and choose where to restart the pipeline without losing history. |
+“The rate reached 21% in June.” The source says orders were at 21% and clicks at 11%. A number matches. The sentence still needs a metric.
 
-## Would you ship it?
+In a local prototype, I compared rule-based checks with a language model and a Python validator. I set the analytical questions and acceptance criteria with AI coding agents, which also implemented and tested the prototype.
 
-In a synthetic seven-day test, revenue **per user** rose 4.71%. The rollout rule said to ship. The experiment contract required a check on daily active users, but the table contained no DAU measurements for either group.
+| Stage | What the prototype showed | Explore a related public example |
+| --- | --- | --- |
+| Build | Python rules resolved 11 of 16 synthetic claims correctly. Five needed review. | [Trusted Metrics Copilot](https://davydov.my/engineering/trusted-metrics/#definitions) |
+| Evaluate | The hybrid added zero correct decisions beyond the expanded rules. Both paths relied on the same parser. | [Experiment Reviewer](https://davydov.my/engineering/experiment-reviewer/) · [Metric Knowledge MCP](https://davydov.my/engineering/metric-knowledge/) |
+| Operate | A simulated review survived SQLite backup and restore. The two event exports matched byte for byte. | [SourceWatch](https://davydov.my/engineering/sourcewatch/) |
 
-[Try the five scenarios](https://davydov.my/engineering/experiment-reviewer/) · [Explore the AB Factory repository](https://github.com/yzotop/ab-factory-demo) · [Read the Python code](https://github.com/yzotop/ab-factory-demo/tree/69fd876029b1d142186504224b61c499882efd68/reviewer)
+These are development checks on synthetic data. The public examples illustrate individual techniques. Team adoption and time savings remain unmeasured.
 
-The rule-based reviewer checks short Russian memos. On 24 synthetic test memos it correctly identified and assessed **53 of 68 claims**. In one case it endorsed a recommendation the author had asked to delete.
-
-[Inspect the failure and reproduce the benchmark](https://github.com/yzotop/ab-factory-demo/blob/69fd876029b1d142186504224b61c499882efd68/research/memo-benchmark-v1/README.md)
-
-## Analytics Office · When data arrives late
-
-Store 16 had the largest increase in the value of returns. The team reviewed it. Then 15 late records moved store 17 into first place. Which parts of the original review still hold?
-
-[Take the 90-second tour in Russian](https://davydov.my/office/#tour) · [Inspect the browser code](https://github.com/yzotop/alexdavydov.github.io/tree/main/office)
-
-This interactive scenario uses synthetic retail data and rule-based behavior in the browser.
-
-[More projects, writing and contact details](https://davydov.my/)
+[Engineering portfolio](https://davydov.my/engineering/) · [Analytics Office walkthrough in Russian](https://davydov.my/office/#tour) · [Contact](https://davydov.my/)
